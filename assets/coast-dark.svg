@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="220" viewBox="0 0 1100 220" role="img" aria-label="A quiet shoreline, wind and a distant horizon">
+<defs><linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#14232d"/><stop offset="1" stop-color="#263b43"/></linearGradient></defs>
+<rect width="1100" height="220" rx="16" fill="url(#horizon)"/>
+<circle cx="821" cy="68" r="28" fill="#d5c5a5" opacity=".46"/>
+<circle cx="821" cy="68" r="43" fill="none" stroke="#d5c5a5" opacity=".27"/>
+<g fill="none" stroke="#85aaa8" stroke-linecap="round">
+  <path d="M 0 146 C 160 135, 232 158, 382 145 S 645 129, 801 145 S 1001 153, 1100 144" stroke-width="1.6" opacity=".7"/>
+  <path d="M 0 164 C 176 156, 230 179, 385 166 S 646 154, 825 170 S 1020 166, 1100 162" stroke-width="1" opacity=".45"/>
+  <path d="M 0 188 C 162 179, 269 194, 425 181 S 678 178, 822 187 S 1013 183, 1100 185" stroke-width="1" opacity=".36"/>
+  <path d="M 0 208 C 186 193, 305 212, 451 201 S 699 200, 833 205 S 1018 203, 1100 203" stroke-width="1" opacity=".28"/>
+  <path d="M 70 76 C 138 52, 169 67, 219 56 M 110 93 C 166 78, 197 86, 256 72" stroke-width="1" opacity=".4"/>
+  <path d="M 901 46 q 9 -8 19 1 q 10 -9 19 -2" stroke-width="1.4"/>
+  <path d="M 951 63 q 7 -6 14 1 q 7 -6 14 -2" stroke-width="1"/>
+</g>
+<path d="M0 177 C 128 151, 190 167, 315 183 L 315 220 L 0 220 Z" fill="#355258" opacity=".48"/>
+<path d="M 0 143 Q 164 135 299 153" stroke="#c2d2ce" stroke-width=".9" opacity=".35" fill="none"/>
+<g fill="#edcfaa">
+<circle cx="98" cy="44" r="1.6"/><circle cx="258" cy="96" r="1.4"/><circle cx="709" cy="38" r="1.8"/>
+</g>
+<text x="57" y="40" font-family="Georgia, serif" font-size="13" letter-spacing="2.4" fill="#c2d2ce">BEYOND THE HORIZON</text>
+</svg>
