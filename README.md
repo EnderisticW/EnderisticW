@@ -1,5 +1,3 @@
-<p align="right"><strong>English</strong> &nbsp;·&nbsp; <a href="./README.zh-CN.md">简体中文</a></p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <img src="./assets/hero-light.svg" alt="Ender — field notes on intelligence, interpretation, and little wonders" width="100%">
@@ -23,19 +21,11 @@ I'm drawn to **mechanistic interpretability**: the quiet, often surprising machi
 
 ### Selected work
 
-| Useful little things | Other worlds to wander |
+Two little corners of my world: one makes coding easier, and the other is for looking up at the stars.
+
+| A little utility | A little universe |
 | :--- | :--- |
-| **[python-lazy-format](https://github.com/EnderisticW/python-lazy-format)**<br>A tiny VS Code extension that tidies Python spacing when you press Enter. | **[Starry Sky Lab](https://github.com/EnderisticW/starry-sky-lab)**<br>An imaginary observatory with interactive stars, research logs, and a little wonder. **[Visit ↗](https://enderisticw.github.io/starry-sky-lab/)** |
-| **[ReproPilot](https://github.com/EnderisticW/ReproPilot)**<br>A human-in-the-loop experiment agent for reproducible machine learning, with approval and safety checks. | **[Chronoscape](https://github.com/EnderisticW/chronoscape)**<br>An evolving experiment in seeing the present within the much longer story of civilization. |
-
-<details>
-<summary>And a few more small experiments…</summary>
-
-- [Q-learning Maze Lab](https://github.com/EnderisticW/Q-learning-Maze-Lab) — learning reinforcement learning through a visual maze.
-- [Monte Carlo Area Estimator](https://github.com/EnderisticW/monte-carlo-area-estimator) — drawing polygons and watching randomness estimate their area.
-- [Learning Journey](https://github.com/EnderisticW/Learning_Journey) — a place for miscellaneous notes along the way.
-
-</details>
+| **[python-lazy-format](https://github.com/EnderisticW/python-lazy-format)**<br>A tiny VS Code extension that tidies Python spacing when you press Enter. | **[Starry Sky Lab](https://github.com/EnderisticW/starry-sky-lab)**<br>An imaginary observatory with interactive stars, research logs, and a little wonder. **[Visit the observatory ↗](https://enderisticw.github.io/starry-sky-lab/)** |
 
 ### Currently curious about
 
